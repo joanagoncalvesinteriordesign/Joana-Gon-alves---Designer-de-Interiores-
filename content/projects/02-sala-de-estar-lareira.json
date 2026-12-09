@@ -1,0 +1,42 @@
+{
+  "id": "proj-sala-estar-lareira",
+  "title": "Sala de Estar com Lareira Linear & Estantes Iluminadas",
+  "titleEn": "Living Room with Linear Fireplace & Illuminated Shelving",
+  "division": "Sala de Estar",
+  "divisionEn": "Living Room",
+  "category": "Salas de estar",
+  "date": "",
+  "description": "Composição simétrica orientada para a zona de estar, integrando móvel de TV à medida com lareira linear, estantes em MDF com folha de carvalho retroiluminadas, sofá de linhas retas e poltronas curvas em tecido bouclé.",
+  "descriptionEn": "Symmetrical living room anchored by a custom media wall with a linear fireplace, backlit oak-veneered MDF shelving, structured upholstery, and curved bouclé armchairs.",
+  "coverImage": "/assets/optimized/IMG_1812_04f6924c.webp",
+  "gallery": [
+    {
+      "id": "gal-sala-1",
+      "url": "/assets/optimized/IMG_1812_04f6924c.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Vista principal da sala de estar com lareira linear e iluminação cénica",
+      "captionEn": "Main view of the living area with linear hearth and architectural lighting"
+    },
+    {
+      "id": "gal-sala-2",
+      "url": "/assets/optimized/IMG_1823_f8b49115.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Painel ripado em MDF com folha de carvalho e estante vertical de transição",
+      "captionEn": "Vertical oak-veneered MDF slat panelling and illuminated transitional display niche"
+    }
+  ],
+  "specs": {
+    "area": "",
+    "materials": "MDF com Folha de Carvalho, Tecido Bouclé Areia, MDF Lacado Mate, Inox Dourado",
+    "materialsEn": "Oak-Veneered MDF, Sand Bouclé Fabric, Matte Lacquered MDF, Gold Stainless Steel",
+    "lighting": "Iluminação indireta em estantes e focos embutidos no teto",
+    "lightingEn": "Indirect shelf lighting and recessed architectural downlights",
+    "location": "",
+    "software": "SketchUp · 3ds Max"
+  },
+  "featured": true,
+  "published": true,
+  "order": 1
+}

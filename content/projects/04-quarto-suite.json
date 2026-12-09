@@ -1,0 +1,50 @@
+{
+  "id": "proj-quarto-suite",
+  "title": "Suite Principal com Painel Retroiluminado",
+  "titleEn": "Primary Suite with Backlit Feature Wall",
+  "division": "Quarto",
+  "divisionEn": "Bedroom",
+  "category": "Quartos",
+  "date": "",
+  "description": "Suite desenhada para privilegiar o conforto visual e acústico, com cabeceira estofada em tons neutros, painel central texturizado emoldurado por MDF com folha de carvalho e espelhos verticais, mesas de cabeceira em MDF lacado e cortinados translúcidos.",
+  "descriptionEn": "Serene primary bedroom crafted around a neutral upholstered headboard, backlit textured feature panel framed in oak-veneered MDF and vertical mirrors, lacquered MDF nightstands, and floor-to-ceiling sheer drapery.",
+  "coverImage": "/assets/optimized/B1361F03-4875-4C90-AE07-D44CFE9387DD_4c50b9dd.webp",
+  "gallery": [
+    {
+      "id": "gal-quarto-1",
+      "url": "/assets/optimized/B1361F03-4875-4C90-AE07-D44CFE9387DD_4c50b9dd.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Vista frontal simétrica da cama estofada e painel central iluminado",
+      "captionEn": "Symmetrical front elevation of the upholstered bed and backlit feature wall"
+    },
+    {
+      "id": "gal-quarto-2",
+      "url": "/assets/optimized/5F98FBB6-AEED-4E08-B3C2-F2D7C194BCB0_82c1aa0c.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Perspetiva lateral evidenciando o roupeiro embutido em MDF lacado de portas lisas",
+      "captionEn": "Side perspective highlighting the flush lacquered MDF built-in wardrobe wall"
+    },
+    {
+      "id": "gal-quarto-3",
+      "url": "/assets/optimized/A21B08BB-C11B-4865-A319-7C2A7BC9C73A_56602f9c.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Incidência de luz natural através dos cortinados de linho do chão ao teto",
+      "captionEn": "Natural morning daylight filtering through floor-to-ceiling linen curtains"
+    }
+  ],
+  "specs": {
+    "area": "",
+    "materials": "Estofo Bouclé Creme, Estuque Decorativo, MDF com Folha de Carvalho, MDF Lacado, Espelho",
+    "materialsEn": "Cream Bouclé Upholstery, Textured Plaster, Oak-Veneered MDF, Lacquered MDF, Mirror",
+    "lighting": "Sanca LED vertical de luz quente e suspensões ovais de cabeceira",
+    "lightingEn": "Warm vertical LED coves paired with oval bedside pendant globes",
+    "location": "",
+    "software": "SketchUp · 3ds Max"
+  },
+  "featured": true,
+  "published": true,
+  "order": 3
+}

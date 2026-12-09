@@ -1,0 +1,726 @@
+media:
+  - name: images
+    label: Imagens & Logótipos
+    input: public/assets
+    output: /assets
+    categories:
+      - image
+    rename: safe
+
+  - name: documents
+    label: PDFs & Vídeos
+    input: public/assets
+    output: /assets
+    extensions:
+      - pdf
+      - mp4
+      - webm
+    rename: safe
+
+content:
+  - name: profile
+    label: Perfil & Apresentação
+    type: file
+    path: content/profile.json
+    format: json
+    fields:
+      - name: fullName
+        label: Nome completo
+        type: string
+        required: true
+      - name: professionalTitle
+        label: Profissão / Título (PT)
+        type: string
+        required: true
+      - name: professionalTitleEn
+        label: Profissão / Título (EN)
+        type: string
+      - name: intro
+        label: Apresentação inicial (PT)
+        type: text
+        required: true
+      - name: introEn
+        label: Apresentação inicial (EN)
+        type: text
+      - name: bio
+        label: Sobre mim / Perfil pessoal (PT)
+        type: text
+        required: true
+      - name: bioEn
+        label: Sobre mim / Perfil pessoal (EN)
+        type: text
+      - name: photoUrl
+        label: Logótipo / Imagem principal do topo
+        type: image
+        options:
+          media: images
+      - name: cvPhotoUrl
+        label: Fotografia circular (CV PDF Editorial)
+        type: image
+        options:
+          media: images
+      - name: cvPdfUrl
+        label: Ficheiro PDF do Currículo Original
+        type: file
+        options:
+          media: documents
+
+  - name: cv
+    label: Experiência, Formação & Competências
+    type: file
+    path: content/cv.json
+    format: json
+    fields:
+      - name: experiences
+        label: Experiência Profissional
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{fields.company} — {fields.role} ({fields.period})"
+        fields:
+          - name: id
+            label: Identificador único (opcional)
+            type: string
+          - name: company
+            label: Empresa / Entidade
+            type: string
+            required: true
+          - name: role
+            label: Função (PT)
+            type: string
+            required: true
+          - name: roleEn
+            label: Função (EN)
+            type: string
+          - name: period
+            label: Período (PT)
+            type: string
+            required: true
+          - name: periodEn
+            label: Período (EN)
+            type: string
+          - name: description
+            label: Descrição das atividades (PT)
+            type: text
+            required: true
+          - name: descriptionEn
+            label: Descrição das atividades (EN)
+            type: text
+          - name: order
+            label: Ordem
+            type: number
+            default: 0
+
+      - name: education
+        label: Formação Académica
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{fields.institution} — {fields.program}"
+        fields:
+          - name: id
+            label: Identificador único (opcional)
+            type: string
+          - name: institution
+            label: Instituição de Ensino
+            type: string
+            required: true
+          - name: program
+            label: Curso / Programa (PT)
+            type: string
+            required: true
+          - name: programEn
+            label: Curso / Programa (EN)
+            type: string
+          - name: grade
+            label: Classificação final (PT)
+            type: string
+          - name: gradeEn
+            label: Classificação final (EN)
+            type: string
+          - name: period
+            label: Período
+            type: string
+          - name: description
+            label: Descrição (PT)
+            type: text
+          - name: descriptionEn
+            label: Descrição (EN)
+            type: text
+          - name: order
+            label: Ordem
+            type: number
+            default: 0
+
+      - name: certifications
+        label: Formação Complementar
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{fields.institution} — {fields.title}"
+        fields:
+          - name: id
+            label: Identificador único (opcional)
+            type: string
+          - name: institution
+            label: Entidade Formadora
+            type: string
+            required: true
+          - name: title
+            label: Nome da formação (PT)
+            type: string
+            required: true
+          - name: titleEn
+            label: Nome da formação (EN)
+            type: string
+          - name: period
+            label: Período
+            type: string
+          - name: qualification
+            label: Qualificação (PT)
+            type: string
+          - name: qualificationEn
+            label: Qualificação (EN)
+            type: string
+          - name: certificateUrl
+            label: Ficheiro / Link do Certificado (opcional)
+            type: file
+            options:
+              media: documents
+          - name: order
+            label: Ordem
+            type: number
+            default: 0
+
+      - name: skills
+        label: Competências Relevantes
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.label}"
+        fields:
+          - name: id
+            label: Identificador único (opcional)
+            type: string
+          - name: label
+            label: Competência (PT)
+            type: string
+            required: true
+          - name: labelEn
+            label: Competência (EN)
+            type: string
+          - name: order
+            label: Ordem
+            type: number
+            default: 0
+
+      - name: software
+        label: Software e Ferramentas
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name} — {fields.category}"
+        fields:
+          - name: id
+            label: Identificador único (opcional)
+            type: string
+          - name: name
+            label: Nome do programa
+            type: string
+            required: true
+          - name: category
+            label: Categoria / Área
+            type: string
+          - name: logoUrl
+            label: Logótipo personalizado (opcional)
+            type: image
+            options:
+              media: images
+          - name: order
+            label: Ordem
+            type: number
+            default: 0
+
+      - name: customSections
+        label: Secções Adicionais (Opcional)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title}"
+        fields:
+          - name: id
+            label: Identificador único (opcional)
+            type: string
+          - name: title
+            label: Título (PT)
+            type: string
+            required: true
+          - name: titleEn
+            label: Título (EN)
+            type: string
+          - name: subtitle
+            label: Subtítulo / Número (PT)
+            type: string
+          - name: subtitleEn
+            label: Subtítulo / Número (EN)
+            type: string
+          - name: body
+            label: Conteúdo (PT)
+            type: text
+          - name: bodyEn
+            label: Conteúdo (EN)
+            type: text
+          - name: visible
+            label: Visível no site
+            type: boolean
+            default: true
+          - name: order
+            label: Ordem
+            type: number
+            default: 0
+
+  - name: projects
+    label: Projetos de Portfólio
+    type: collection
+    path: content/projects
+    format: json
+    filename: "{fields.division}-{fields.title}.json"
+    view:
+      primary: title
+      fields:
+        - title
+        - division
+        - category
+        - published
+        - order
+    fields:
+      - name: id
+        label: Identificador único (opcional)
+        type: string
+      - name: order
+        label: Ordem de exibição
+        type: number
+        default: 0
+      - name: published
+        label: Publicado no website
+        type: boolean
+        default: true
+      - name: featured
+        label: Destaque nas Divisões / Topo
+        type: boolean
+        default: true
+      - name: division
+        label: Divisão (PT)
+        type: string
+        required: true
+      - name: divisionEn
+        label: Divisão (EN)
+        type: string
+      - name: title
+        label: Título do projeto (PT)
+        type: string
+        required: true
+      - name: titleEn
+        label: Título do projeto (EN)
+        type: string
+      - name: category
+        label: Categoria
+        type: select
+        required: true
+        default: Salas de estar
+        options:
+          values:
+            - Salas de estar
+            - Salas de jantar
+            - Cozinhas
+            - Quartos
+            - Mobiliário personalizado
+            - Visualização 3D
+            - Outros projetos
+      - name: date
+        label: Ano / Data (opcional)
+        type: string
+      - name: description
+        label: Memória descritiva (PT)
+        type: text
+      - name: descriptionEn
+        label: Memória descritiva (EN)
+        type: text
+      - name: coverImage
+        label: Imagem de capa
+        type: image
+        required: true
+        options:
+          media: images
+      - name: gallery
+        label: Galeria do projeto (Imagens, Plantas & Vídeos)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.mediaType} — {fields.caption}"
+        fields:
+          - name: id
+            label: Identificador único (opcional)
+            type: string
+          - name: mediaType
+            label: Tipo de elemento
+            type: select
+            default: render
+            options:
+              values:
+                - value: render
+                  label: Render 3D
+                - value: photo
+                  label: Fotografia
+                - value: plan
+                  label: Planta Técnica
+                - value: axonometric
+                  label: Axonométrica
+                - value: moodboard
+                  label: Moodboard
+                - value: video
+                  label: Vídeo
+          - name: url
+            label: Imagem
+            type: image
+            options:
+              media: images
+          - name: videoUrl
+            label: Ficheiro de vídeo MP4/WebM (apenas se Tipo = Vídeo)
+            type: file
+            options:
+              media: documents
+          - name: caption
+            label: Legenda (PT)
+            type: string
+          - name: captionEn
+            label: Legenda (EN)
+            type: string
+      - name: specs
+        label: Ficha Técnica
+        type: object
+        fields:
+          - name: area
+            label: Área (opcional)
+            type: string
+          - name: materials
+            label: Materiais (PT)
+            type: string
+          - name: materialsEn
+            label: Materiais (EN)
+            type: string
+          - name: lighting
+            label: Iluminação (PT)
+            type: string
+          - name: lightingEn
+            label: Iluminação (EN)
+            type: string
+          - name: location
+            label: Localização (opcional)
+            type: string
+          - name: software
+            label: Software utilizado
+            type: string
+
+  - name: contacts
+    label: Contactos & Redes Sociais
+    type: file
+    path: content/contacts.json
+    format: json
+    fields:
+      - name: phone
+        label: Telefone
+        type: string
+      - name: showPhone
+        label: Mostrar telefone
+        type: boolean
+        default: true
+      - name: email
+        label: Email de contacto
+        type: string
+        required: true
+      - name: showEmail
+        label: Mostrar email
+        type: boolean
+        default: true
+      - name: location
+        label: Localização
+        type: string
+      - name: showLocation
+        label: Mostrar localização
+        type: boolean
+        default: true
+      - name: linkedin
+        label: URL do LinkedIn
+        type: string
+      - name: showLinkedin
+        label: Mostrar LinkedIn
+        type: boolean
+        default: false
+      - name: instagram
+        label: URL do Instagram
+        type: string
+      - name: showInstagram
+        label: Mostrar Instagram
+        type: boolean
+        default: false
+      - name: website
+        label: URL do Website
+        type: string
+      - name: showWebsite
+        label: Mostrar Website
+        type: boolean
+        default: false
+      - name: otherLinks
+        label: Outras ligações
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.label}"
+        fields:
+          - name: id
+            label: Identificador (opcional)
+            type: string
+          - name: label
+            label: Nome do link
+            type: string
+            required: true
+          - name: url
+            label: Endereço URL
+            type: string
+            required: true
+          - name: visible
+            label: Visível
+            type: boolean
+            default: true
+
+  - name: settings
+    label: Aparência, Textos & SEO
+    type: file
+    path: content/settings.json
+    format: json
+    fields:
+      - name: appearance
+        label: Aparência & Secções
+        type: object
+        fields:
+          - name: backgroundColor
+            label: Cor de fundo (Hex)
+            type: string
+            default: "#EFE6D8"
+          - name: surfaceColor
+            label: Cor de superfície (Hex)
+            type: string
+            default: "#E7DDD0"
+          - name: accentColor
+            label: Cor de destaque (Hex)
+            type: string
+            default: "#736C61"
+          - name: textColor
+            label: Cor de texto (Hex)
+            type: string
+            default: "#4A4742"
+          - name: headingColor
+            label: Cor de títulos (Hex)
+            type: string
+            default: "#262421"
+          - name: displayFont
+            label: Tipo de letra dos títulos
+            type: select
+            default: Jost
+            options:
+              values:
+                - Jost
+                - Cormorant Garamond
+                - Plus Jakarta Sans
+          - name: bodyFont
+            label: Tipo de letra do corpo
+            type: select
+            default: Jost
+            options:
+              values:
+                - Jost
+                - Cormorant Garamond
+                - Plus Jakarta Sans
+          - name: sectionOrder
+            label: Ordem das secções
+            type: select
+            options:
+              multiple: true
+              values:
+                - value: about
+                  label: Sobre Mim
+                - value: experience
+                  label: Experiência Profissional
+                - value: education
+                  label: Formação Académica
+                - value: certifications
+                  label: Formação Complementar
+                - value: skills
+                  label: Competências
+                - value: software
+                  label: Software
+                - value: roomHighlights
+                  label: Destaques por Divisão
+                - value: portfolio
+                  label: Portfólio
+                - value: contacts
+                  label: Contactos
+          - name: sectionVisibility
+            label: Visibilidade das secções
+            type: object
+            fields:
+              - name: about
+                label: Mostrar Sobre Mim
+                type: boolean
+                default: true
+              - name: experience
+                label: Mostrar Experiência
+                type: boolean
+                default: true
+              - name: education
+                label: Mostrar Formação Académica
+                type: boolean
+                default: true
+              - name: certifications
+                label: Mostrar Formação Complementar
+                type: boolean
+                default: true
+              - name: skills
+                label: Mostrar Competências
+                type: boolean
+                default: true
+              - name: software
+                label: Mostrar Software
+                type: boolean
+                default: true
+              - name: roomHighlights
+                label: Mostrar Destaques por Divisão
+                type: boolean
+                default: true
+              - name: portfolio
+                label: Mostrar Portfólio
+                type: boolean
+                default: true
+              - name: contacts
+                label: Mostrar Contactos
+                type: boolean
+                default: true
+
+      - name: translations
+        label: Textos do Website (PT & EN)
+        type: object
+        fields:
+          - name: pt
+            label: Português (PT)
+            type: object
+            fields:
+              - { name: navHome, label: Menu Início, type: string }
+              - { name: navAbout, label: Menu Sobre, type: string }
+              - { name: navExperience, label: Menu Percurso, type: string }
+              - { name: navPortfolio, label: Menu Portfólio, type: string }
+              - { name: navContacts, label: Menu Contactos, type: string }
+              - { name: heroBrandSubtitle, label: Subtítulo da marca no topo, type: string }
+              - { name: heroKicker, label: Subtítulo auxiliar do topo, type: string }
+              - { name: heroFeaturedLabel, label: Etiqueta Projeto em Destaque, type: string }
+              - { name: btnViewCv, label: Botão Ver currículo, type: string }
+              - { name: btnExplorePortfolio, label: Botão Explorar portfólio, type: string }
+              - { name: btnDownloadPdf, label: Botão Descarregar CV, type: string }
+              - { name: btnContact, label: Botão Contactar, type: string }
+              - { name: sectionAboutTitle, label: Título Perfil Pessoal, type: string }
+              - { name: sectionExperienceTitle, label: Título Experiência, type: string }
+              - { name: sectionEducationTitle, label: Título Formação Académica, type: string }
+              - { name: sectionCertificationsTitle, label: Título Formação Complementar, type: string }
+              - { name: sectionSkillsTitle, label: Título Competências, type: string }
+              - { name: sectionSoftwareTitle, label: Título Software, type: string }
+              - { name: sectionRoomHighlightsKicker, label: Subtítulo Destaques, type: string }
+              - { name: sectionRoomHighlightsTitle, label: Título Destaques por Divisão, type: string }
+              - { name: sectionRoomHighlightsSubtitle, label: Descrição Destaques, type: text }
+              - { name: sectionPortfolioTitle, label: Título Portfólio, type: string }
+              - { name: sectionPortfolioSubtitle, label: Descrição Portfólio, type: text }
+              - { name: sectionContactsTitle, label: Título Contactos, type: string }
+              - { name: sectionContactsSubtitle, label: Descrição Contactos, type: text }
+              - { name: filterAll, label: Filtro Todos, type: string }
+              - { name: viewProject, label: Botão Ver projeto, type: string }
+              - { name: pdfEditorialLabel, label: PDF Editorial, type: string }
+              - { name: pdfAtsLabel, label: PDF ATS, type: string }
+              - { name: contactFormName, label: Formulário Nome, type: string }
+              - { name: contactFormEmail, label: Formulário Email, type: string }
+              - { name: contactFormSubject, label: Formulário Assunto, type: string }
+              - { name: contactFormMessage, label: Formulário Mensagem, type: string }
+              - { name: contactFormSubmit, label: Formulário Botão Enviar, type: string }
+              - { name: contactFormSuccess, label: Formulário Mensagem de Sucesso, type: string }
+              - { name: footerTagline, label: Subtítulo do rodapé, type: string }
+          - name: en
+            label: Inglês (EN)
+            type: object
+            fields:
+              - { name: navHome, label: Menu Home, type: string }
+              - { name: navAbout, label: Menu About, type: string }
+              - { name: navExperience, label: Menu Experience, type: string }
+              - { name: navPortfolio, label: Menu Portfolio, type: string }
+              - { name: navContacts, label: Menu Contact, type: string }
+              - { name: heroBrandSubtitle, label: Brand subtitle, type: string }
+              - { name: heroKicker, label: Top kicker, type: string }
+              - { name: heroFeaturedLabel, label: Featured label, type: string }
+              - { name: btnViewCv, label: View CV button, type: string }
+              - { name: btnExplorePortfolio, label: Explore Portfolio button, type: string }
+              - { name: btnDownloadPdf, label: Download CV button, type: string }
+              - { name: btnContact, label: Contact button, type: string }
+              - { name: sectionAboutTitle, label: About title, type: string }
+              - { name: sectionExperienceTitle, label: Experience title, type: string }
+              - { name: sectionEducationTitle, label: Education title, type: string }
+              - { name: sectionCertificationsTitle, label: Training title, type: string }
+              - { name: sectionSkillsTitle, label: Skills title, type: string }
+              - { name: sectionSoftwareTitle, label: Software title, type: string }
+              - { name: sectionRoomHighlightsKicker, label: Highlights kicker, type: string }
+              - { name: sectionRoomHighlightsTitle, label: Highlights title, type: string }
+              - { name: sectionRoomHighlightsSubtitle, label: Highlights subtitle, type: text }
+              - { name: sectionPortfolioTitle, label: Portfolio title, type: string }
+              - { name: sectionPortfolioSubtitle, label: Portfolio subtitle, type: text }
+              - { name: sectionContactsTitle, label: Contacts title, type: string }
+              - { name: sectionContactsSubtitle, label: Contacts subtitle, type: text }
+              - { name: filterAll, label: Filter All, type: string }
+              - { name: viewProject, label: View project button, type: string }
+              - { name: pdfEditorialLabel, label: Editorial PDF label, type: string }
+              - { name: pdfAtsLabel, label: ATS PDF label, type: string }
+              - { name: contactFormName, label: Form Name, type: string }
+              - { name: contactFormEmail, label: Form Email, type: string }
+              - { name: contactFormSubject, label: Form Subject, type: string }
+              - { name: contactFormMessage, label: Form Message, type: string }
+              - { name: contactFormSubmit, label: Form Submit, type: string }
+              - { name: contactFormSuccess, label: Form Success message, type: string }
+              - { name: footerTagline, label: Footer tagline, type: string }
+
+      - name: seo
+        label: SEO & Partilha Social
+        type: object
+        fields:
+          - name: title
+            label: Título da página (Browser / Google)
+            type: string
+          - name: description
+            label: Descrição SEO
+            type: text
+          - name: ogTitle
+            label: Título de partilha (Open Graph)
+            type: string
+          - name: ogDescription
+            label: Descrição de partilha (Open Graph)
+            type: text
+          - name: ogImage
+            label: Imagem de partilha social
+            type: image
+            options:
+              media: images
+          - name: customDomainNote
+            label: Nota / Domínio personalizado (opcional)
+            type: string

@@ -1,0 +1,134 @@
+{
+  "experiences": [
+    {
+      "id": "exp-jg-mobiliario",
+      "company": "JG Mobiliário Interiores",
+      "role": "Designer de Interiores",
+      "roleEn": "Interior Designer",
+      "period": "2022 até à atualidade",
+      "periodEn": "2022 — Present",
+      "description": "Realização de projetos 3D e desenho técnico dos mesmos, bem como execução de orçamentos. Contacto com fornecedores de derivados de madeira e tecidos. Acompanhamento em obra e em produção. Atendimento ao público na loja física e em feiras de mobiliário (Capital do Móvel).",
+      "descriptionEn": "3D interior design projects, technical drafting, and budget preparation. Direct coordination with wood-based panel and textile suppliers. Supervision during site installation and production. Client service in the showroom and at furniture trade fairs (Capital do Móvel).",
+      "order": 0
+    },
+    {
+      "id": "exp-domkapa",
+      "company": "Domkapa — Estágio Curricular",
+      "role": "Design de Equipamento",
+      "roleEn": "Furniture & Equipment Design (Curricular Internship)",
+      "period": "2019 a 2020",
+      "periodEn": "2019 — 2020",
+      "description": "Realização de projetos em 3D e execução de orçamentos detalhados dos projetos desenvolvidos. Atendimento ao público durante o período de estágio.",
+      "descriptionEn": "Development of 3D design proposals and detailed project budgeting. Client assistance and showroom support throughout the internship.",
+      "order": 1
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-arvore",
+      "institution": "Escola Artística e Profissional Árvore",
+      "program": "Ensino Profissional",
+      "programEn": "Vocational & Artistic Education",
+      "grade": "Classificação final de 17 valores",
+      "gradeEn": "Final grade: 17 / 20",
+      "period": "",
+      "description": "Conclusão do curso com classificação final de 17 valores. Desenvolvimento de objetivos a nível pessoal e profissional, com consolidação de competências nos programas lecionados.",
+      "descriptionEn": "Completed the program with a final grade of 17/20. Achieved personal and professional milestones while building strong proficiency across core design software.",
+      "order": 0
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-cfpimm-sketchup",
+      "institution": "CFPIMM",
+      "title": "SketchUp — Níveis 1 e 2",
+      "titleEn": "SketchUp — Levels 1 & 2",
+      "period": "2021 a 2022",
+      "qualification": "Qualificação 5/5 valores",
+      "qualificationEn": "Grade: 5 / 5",
+      "certificateUrl": "",
+      "order": 0
+    },
+    {
+      "id": "cert-cfpimm-3dsmax",
+      "institution": "CFPIMM",
+      "title": "Studio 3D Max — Níveis 1 e 2",
+      "titleEn": "3ds Max Studio — Levels 1 & 2",
+      "period": "2022 a 2023",
+      "qualification": "Qualificação 5/5 valores",
+      "qualificationEn": "Grade: 5 / 5",
+      "certificateUrl": "",
+      "order": 1
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-1",
+      "label": "Resolução de conflitos",
+      "labelEn": "Conflict resolution",
+      "order": 0
+    },
+    {
+      "id": "skill-2",
+      "label": "Capacidade de comunicação",
+      "labelEn": "Communication skills",
+      "order": 1
+    },
+    {
+      "id": "skill-3",
+      "label": "Solução de problemas",
+      "labelEn": "Problem solving",
+      "order": 2
+    },
+    {
+      "id": "skill-4",
+      "label": "Sempre pronta para ajudar",
+      "labelEn": "Collaborative mindset",
+      "order": 3
+    },
+    {
+      "id": "skill-5",
+      "label": "Forte ética no trabalho",
+      "labelEn": "Strong work ethic",
+      "order": 4
+    }
+  ],
+  "software": [
+    {
+      "id": "sw-1",
+      "name": "SketchUp",
+      "category": "Modelação 3D",
+      "logoUrl": "",
+      "order": 0
+    },
+    {
+      "id": "sw-2",
+      "name": "3ds Max",
+      "category": "Visualização 3D",
+      "logoUrl": "",
+      "order": 1
+    },
+    {
+      "id": "sw-3",
+      "name": "AutoCAD",
+      "category": "Desenho Técnico",
+      "logoUrl": "",
+      "order": 2
+    },
+    {
+      "id": "sw-4",
+      "name": "Photoshop",
+      "category": "Pós-Produção",
+      "logoUrl": "",
+      "order": 3
+    },
+    {
+      "id": "sw-5",
+      "name": "Office",
+      "category": "Orçamentação & Gestão",
+      "logoUrl": "",
+      "order": 4
+    }
+  ],
+  "customSections": []
+}

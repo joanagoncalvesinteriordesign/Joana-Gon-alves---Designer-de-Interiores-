@@ -1,0 +1,50 @@
+{
+  "id": "proj-cozinha-marmore",
+  "title": "Cozinha Contemporânea em Silestone & MDF Folheado a Carvalho",
+  "titleEn": "Contemporary Silestone & Oak-Veneered MDF Kitchen",
+  "division": "Cozinha",
+  "divisionEn": "Kitchen",
+  "category": "Cozinhas",
+  "date": "",
+  "description": "Projeto integral de cozinha em espaço aberto com ilha central revestida a Silestone, frentes em MDF lacado mate em branco quente e módulo superior em MDF com folha de carvalho natural com iluminação LED embutida.",
+  "descriptionEn": "Open-concept kitchen featuring a Silestone waterfall island, warm matte lacquered MDF cabinetry, and natural oak-veneered MDF upper volumes illuminated by concealed linear LED strips.",
+  "coverImage": "/assets/optimized/471d28e1-7bb6-4264-83ce-8ba8453b7726_6bc08338.webp",
+  "gallery": [
+    {
+      "id": "gal-coz-1",
+      "url": "/assets/optimized/471d28e1-7bb6-4264-83ce-8ba8453b7726_6bc08338.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Perspetiva geral da ilha central em Silestone e luminárias suspensas em inox dourado",
+      "captionEn": "Perspective view of the Silestone central island and brushed gold stainless steel pendant fixtures"
+    },
+    {
+      "id": "gal-coz-2",
+      "url": "/assets/optimized/71ab6df6-d94d-4e1b-8ce3-beabdc69a36f_fd43dff9.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Alçado frontal com bancada para três lugares e coluna técnica de eletrodomésticos",
+      "captionEn": "Front elevation with three-seat breakfast bar and integrated appliance tower"
+    },
+    {
+      "id": "gal-coz-3",
+      "url": "/assets/optimized/77634996-6da3-4803-914f-23917d819e89_a29b259b.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Detalhe de materiais: Silestone, MDF com folha de carvalho e fornos encastrados",
+      "captionEn": "Material detail showcasing Silestone, oak-veneered MDF, and built-in ovens"
+    }
+  ],
+  "specs": {
+    "area": "",
+    "materials": "Silestone, MDF Lacado Mate Branco, MDF com Folha de Carvalho Natural",
+    "materialsEn": "Silestone, Matte White Lacquered MDF, Natural Oak-Veneered MDF",
+    "lighting": "Fita LED 3000K embutida, suspensões circulares em inox dourado",
+    "lightingEn": "Recessed 3000K LED strips, circular gold stainless steel pendants",
+    "location": "",
+    "software": "SketchUp · 3ds Max"
+  },
+  "featured": true,
+  "published": true,
+  "order": 0
+}

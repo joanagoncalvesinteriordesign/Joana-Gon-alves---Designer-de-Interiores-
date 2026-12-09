@@ -1,0 +1,34 @@
+{
+  "id": "proj-corredor-galeria",
+  "title": "Corredor & Galeria de Circulação",
+  "titleEn": "Textured Art Circulation Hallway",
+  "division": "Corredor & Hall",
+  "divisionEn": "Hallway",
+  "category": "Visualização 3D",
+  "date": "",
+  "description": "Espaço de distribuição valorizado como galeria privada através de revestimento mural contínuo em textura quente, composição assimétrica de telas abstratas monocromáticas, portas faceadas em MDF lacado a branco com ferragens pretas e iluminação direcionada.",
+  "descriptionEn": "Circulation corridor elevated into a quiet private gallery using continuous textured wallcoverings, monochrome abstract canvases, flush matte white lacquered MDF doors with matte black hardware, and accent ceiling lighting.",
+  "coverImage": "/assets/optimized/IMG_1809_acccd140.webp",
+  "gallery": [
+    {
+      "id": "gal-hall-1",
+      "url": "/assets/optimized/IMG_1809_acccd140.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Composição mural com quadros texturizados e portas minimalistas em MDF lacado",
+      "captionEn": "Wall gallery composition paired with minimalist flush lacquered MDF doors"
+    }
+  ],
+  "specs": {
+    "area": "",
+    "materials": "Pavimento Flutuante Carvalho, MDF Lacado Mate, Papel de Parede Texturizado, Ferragens Preto Mate",
+    "materialsEn": "Oak Engineered Flooring, Matte Lacquered MDF, Textured Wallcovering, Matte Black Hardware",
+    "lighting": "Focos embutidos orientados para valorização das obras murais",
+    "lightingEn": "Recessed ceiling downlights positioned for gallery wall wash",
+    "location": "",
+    "software": "SketchUp · 3ds Max"
+  },
+  "featured": true,
+  "published": true,
+  "order": 4
+}

@@ -1,0 +1,42 @@
+{
+  "id": "proj-sala-jantar-open",
+  "title": "Sala de Jantar Open Space & Aparador Curvo",
+  "titleEn": "Open-Plan Dining Room & Curved MDF Sideboard",
+  "division": "Sala de Jantar",
+  "divisionEn": "Dining Room",
+  "category": "Salas de jantar",
+  "date": "",
+  "description": "Zona de refeições desenhada em continuidade com a cozinha e o jardim exterior. Destaque para a mesa oval com tampo em Silestone e aro em inox dourado sobre base ripada em MDF com folha de carvalho, acompanhada de aparador curvo em MDF folheado e espelho circular.",
+  "descriptionEn": "Dining area flowing seamlessly between the kitchen and garden terrace, featuring an oval Silestone table with gold stainless steel trim on a fluted oak-veneered MDF pedestal, paired with a curved veneered MDF sideboard and oversized round mirror.",
+  "coverImage": "/assets/optimized/IMG_1813_907af5c3.webp",
+  "gallery": [
+    {
+      "id": "gal-jantar-1",
+      "url": "/assets/optimized/IMG_1813_907af5c3.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Enquadramento da mesa oval de oito lugares e ligação visual à cozinha",
+      "captionEn": "Overview of the eight-seat oval dining table opening onto the kitchen"
+    },
+    {
+      "id": "gal-jantar-2",
+      "url": "/assets/optimized/IMG_1814_3961853e.webp",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Detalhe do aparador em MDF com folha de carvalho com extremidades curvas e espelho em inox dourado",
+      "captionEn": "Detail of the rounded-edge oak-veneered MDF sideboard and circular gold stainless steel mirror"
+    }
+  ],
+  "specs": {
+    "area": "",
+    "materials": "Silestone com aro em Inox Dourado, MDF Ripado com Folha de Carvalho, Revestimento Mural Texturizado",
+    "materialsEn": "Silestone with Gold Stainless Steel Trim, Fluted Oak-Veneered MDF, Textured Wallcovering",
+    "lighting": "Luminária suspensa linear com globos opalinos e luz natural lateral",
+    "lightingEn": "Linear opal-globe chandelier complemented by garden daylighting",
+    "location": "",
+    "software": "SketchUp · 3ds Max"
+  },
+  "featured": true,
+  "published": true,
+  "order": 2
+}
