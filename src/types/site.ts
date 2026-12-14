@@ -5,6 +5,7 @@ export type ProjectCategory =
   | 'Salas de jantar'
   | 'Cozinhas'
   | 'Quartos'
+  | 'Escritório'
   | 'Mobiliário personalizado'
   | 'Visualização 3D'
   | 'Outros projetos';
@@ -14,6 +15,7 @@ export const PROJECT_CATEGORIES: ProjectCategory[] = [
   'Salas de jantar',
   'Cozinhas',
   'Quartos',
+  'Escritório',
   'Mobiliário personalizado',
   'Visualização 3D',
   'Outros projetos',

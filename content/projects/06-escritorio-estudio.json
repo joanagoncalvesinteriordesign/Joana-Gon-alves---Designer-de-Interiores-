@@ -1,0 +1,50 @@
+{
+  "id": "proj-escritorio-estudio",
+  "title": "Escritório Contemporâneo com Marcenaria Ripada & Zona Lúdica",
+  "titleEn": "Contemporary Home Office with Fluted Oak Millwork & Arcade Niche",
+  "division": "Escritório",
+  "divisionEn": "Office",
+  "category": "Escritório",
+  "date": "",
+  "description": "Espaço de trabalho e lazer desenhado à medida, articulando secretária em L em MDF lacado cinzento antracite com painel ripado em MDF com folha de carvalho natural, vitrines superiores em vidro fumado com iluminação LED embutida, estante modular com nichos retroiluminados e integração dedicada para máquina arcade e estação de impressão 3D.",
+  "descriptionEn": "Custom home office and leisure studio pairing an L-shaped matte charcoal lacquered MDF desk with a vertical fluted oak-veneered MDF wall, upper smoked-glass display cabinets with concealed LED strips, a modular backlit shelving system, and integrated niches for an arcade cabinet and 3D printing station.",
+  "coverImage": "/assets/aistudio/Escrito_rio_gamer_com_arcade_e_marcenaria_planejada_fc0d7efe.png",
+  "gallery": [
+    {
+      "id": "gal-esc-1",
+      "url": "/assets/aistudio/Escrito_rio_gamer_com_arcade_e_marcenaria_planejada_fc0d7efe.png",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Perspetiva geral do escritório com secretária em L, painel ripado em MDF com folha de carvalho e estantes modulares",
+      "captionEn": "Main perspective of the office featuring the L-shaped desk, fluted oak-veneered MDF wall, and modular shelving"
+    },
+    {
+      "id": "gal-esc-2",
+      "url": "/assets/aistudio/Estu_dio_de_Trabalho_Moderno_e_Aconchegante_332271d7.png",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Enquadramento da zona de trabalho junto à janela com vitrines em vidro fumado e iluminação LED integrada",
+      "captionEn": "Window-side view of the workstation with smoked-glass upper cabinets and integrated LED strips"
+    },
+    {
+      "id": "gal-esc-3",
+      "url": "/assets/aistudio/Sala_gamer_moderna_com_arcade_Mortal_Kombat_II_1f31ca68.png",
+      "videoUrl": "",
+      "mediaType": "render",
+      "caption": "Alçado da estante assimétrica em MDF lacado cinzento e folha de carvalho com nicho para máquina arcade e impressora 3D",
+      "captionEn": "Elevation of the asymmetrical charcoal lacquered MDF and oak-veneered bookcase with dedicated arcade and 3D printer niches"
+    }
+  ],
+  "specs": {
+    "area": "",
+    "materials": "MDF Lacado Mate Cinzento Antracite, MDF Ripado com Folha de Carvalho Natural, Vidro Fumado com Aro Preto Mate, Pavimento Flutuante Carvalho",
+    "materialsEn": "Matte Charcoal Lacquered MDF, Fluted Natural Oak-Veneered MDF, Smoked Glass with Matte Black Framing, Oak Engineered Flooring",
+    "lighting": "Fita LED 3000K embutida em nichos e vitrines, focos embutidos no teto e luz natural filtrada por cortinado translúcido",
+    "lightingEn": "Recessed 3000K LED strips across niches and glass cabinets, ceiling downlights, and diffused daylight through sheer curtains",
+    "location": "",
+    "software": "SketchUp · 3ds Max"
+  },
+  "featured": true,
+  "published": true,
+  "order": 4
+}

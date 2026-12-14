@@ -22,6 +22,7 @@ const CATEGORY_EN: Record<ProjectCategory, string> = {
   'Salas de jantar': 'Dining Rooms',
   Cozinhas: 'Kitchens',
   Quartos: 'Bedrooms',
+  Escritório: 'Office',
   'Mobiliário personalizado': 'Custom Furniture',
   'Visualização 3D': '3D Visualization',
   'Outros projetos': 'Other Projects',
